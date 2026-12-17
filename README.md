@@ -1,4 +1,7 @@
-# DEAD ZONE: 3-Mission Survival Horror (Godot 4)
+PROJECT TITLE:  DEAD ZONE 2
+NAME: AYYAN TAYYAB
+SAP : 70181076
+3-Mission Survival Horror (Godot 4)
 
 ## Quick Start
 1. Extract `Dead_Zone_Godot4_Final.zip`.
