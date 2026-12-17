@@ -1,0 +1,42 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="DEAD ZONE: 3-Mission Survival Horror"
+config/description="3D 2-Story Survival Horror (Granny's Wooden House, Infected County Jail, Abandoned Hospital) powered by 7 Data Structures & SQLite"
+run/main_scene="res://SCENES/Menu.tscn"
+config/features=PackedStringArray("4.7")
+
+[audio]
+
+general/text_to_speech=true
+
+[autoload]
+
+Database="*res://DATABASE/DatabaseManager.gd"
+SFX="*res://SCRIPTS/SFX.gd"
+GameManager="*res://SCRIPTS/GameManager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=3
+anti_aliasing/quality/msaa_3d=2
